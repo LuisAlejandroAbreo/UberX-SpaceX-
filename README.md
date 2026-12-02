@@ -59,7 +59,3 @@ La implementación se limitará exclusivamente al uso de estándares modernos de
 
 ## 📺 Link presentación APP
 
-```
-https://drive.google.com/file/d/19LFxGLh1d0k6eFb-lW66CyER9NUtPGCo/view?usp=sharing
-```
-
