@@ -56,6 +56,3 @@ La implementación se limitará exclusivamente al uso de estándares modernos de
 - 🔍 Permitir visualizar el detalle de un viaje  
 - 💳 Soporte para distintas tarjetas de crédito
 - 🧾 Generar el recibo pertinente al viaje 
-
-## 📺 Link presentación APP
-
